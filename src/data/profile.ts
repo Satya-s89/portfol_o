@@ -1,0 +1,63 @@
+export const PROFILE = {
+  monogram: "KH.",
+  fullName: "Kaki Hari Satya Srikanth",
+  shortName: "Hari",
+  role: "SPE Student · Frontend & MERN Stack Developer",
+  edition: "PORTFOLIO — VOL. 01",
+  headlineTop: "Engineering fast systems",
+  headlineItalic: "thoughtful",
+  headlineBottom: "interfaces.",
+  summary:
+    "SPE student & Frontend / MERN developer with 10 months at HackBoats—building fast web apps, on-device vision, and voice AI.",
+  quote: "Bugs are just puzzles waiting to be solved.",
+  location: "India",
+  availability: "OPEN TO WORK",
+  email: "kakihari03@gmail.com",
+  github: "https://github.com/Satya-s89",
+  githubHandle: "@Satya-s89",
+  hackboatsOrgUrl: "https://github.com/orgs/HackBoats-LMS/repositories?type=all",
+  linkedin: "https://www.linkedin.com/in/hari-kaki-aa2a1a328/",
+  stats: [
+    { label: "Status", value: "SPE Student" },
+    { label: "Experience", value: "10 Mos · HackBoats" },
+    { label: "Internship Output", value: "23 Projects" },
+    { label: "Group Projects", value: "25+ Shipped" },
+    { label: "Hackathons", value: "3+ Top-3 Finishes" },
+    { label: "Core Stack", value: "MERN · Next.js · TS" },
+  ],
+  highlights: [
+    { value: "25+", label: "Group Projects" },
+    { value: "3+", label: "Hackathons · Top 3 Positions" },
+    { value: "100+", label: "Repos in Personal GitHub" },
+  ],
+  experience: {
+    company: "HackBoats",
+    role: "Frontend & MERN Stack Intern",
+    program: "SPE Student Internship",
+    period: "Mar — Dec 2026 · 10 Months",
+    projectCount: "23 Projects Shipped",
+    orgUrl: "https://github.com/orgs/HackBoats-LMS/repositories?type=all",
+    summary:
+      "Shipped 23 production web apps, LMS portals, assessment tools, and real-time dashboards with Next.js, TypeScript, Prisma, and MongoDB.",
+  },
+  capabilities: [
+    {
+      index: "01",
+      discipline: "Frontend & UI",
+      description: "Responsive, accessible interfaces with strong typographic hierarchy.",
+      items: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Framer Motion"],
+    },
+    {
+      index: "02",
+      discipline: "MERN & Backend",
+      description: "APIs, auth, payments, and relational or document databases.",
+      items: ["Node.js", "Express", "MongoDB", "PostgreSQL", "Prisma", "FastAPI"],
+    },
+    {
+      index: "03",
+      discipline: "AI & Tooling",
+      description: "Browser vision, real-time telephony AI, cloud storage, and linters.",
+      items: ["MediaPipe", "LiveKit SIP", "Twilio", "AWS S3", "Docker", "ESLint"],
+    },
+  ],
+} as const;

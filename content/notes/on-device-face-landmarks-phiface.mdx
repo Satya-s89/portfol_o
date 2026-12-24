@@ -1,0 +1,23 @@
+---
+title: "Running 468-Point Face Mesh Inference Locally in the Browser"
+date: "2026-12-05"
+category: "Computer Vision"
+readingTime: "4 min read"
+excerpt: "Architectural notes from building PhiFace: eliminating server uploads, normalizing head roll, and rendering a live textured facial replica in TypeScript."
+---
+
+When users analyze their own facial proportions, privacy is not a secondary feature—it is the prerequisite for trust. While building **PhiFace**, the primary constraint was keeping every frame on the user's device.
+
+## Why Client-Side WASM Wins
+
+By pairing React and TypeScript with MediaPipe Face Landmarker running directly in the browser, latency drops to frame-rate speeds and server infrastructure disappears entirely.
+
+- **Zero image transport:** Source photos and camera frames never touch an external API.
+- **Roll normalization:** Raw landmark coordinates tilt with head angle; rotating key anchor vectors relative to the inter-pupillary axis stabilizes all 17 ratio calculations.
+- **Tone sampling:** Sampling pixels around cheek, lip, brow, and iris landmarks lets the canvas render a surprisingly human textured replica instead of a sterile wireframe.
+
+> Privacy-first AI feels instantaneous when compute stays beside the pixels.
+
+## Split-View Verification
+
+Building a `Photo | Replica | Split` comparison slider turned abstract geometry numbers—like Golden Ratio alignment, Vertical Thirds, and canthal tilt—into something visually verifiable in a single glance.

@@ -1,0 +1,20 @@
+---
+title: "Enforcing Web Platform Baseline Compatibility at Lint Time"
+date: "2025-09-07"
+category: "Developer Tooling"
+readingTime: "3 min read"
+excerpt: "How Polyfill-Pal turns the official web-features Baseline dataset into immediate ESLint feedback before shipping breaking JS APIs."
+relatedProject: "polyfill-pal"
+---
+
+Every frontend developer has shipped a clean JavaScript helper only to discover later that an older mobile browser lacks support for a subtle API.
+
+## Shifting Compatibility Left
+
+**Polyfill-Pal (`eslint-plugin-baseline`)** brings browser support awareness directly into the editor and CI lint step rather than waiting for manual QA.
+
+- Uses the official `web-features` dataset as the source of truth.
+- Distinguishes APIs with **Widely available** Baseline status from emerging or limited-support features.
+- Integrates into standard flat `eslint.config.js` setups with zero runtime bundle cost.
+
+> The cheapest polyfill is knowing which native APIs are already universally safe to ship.

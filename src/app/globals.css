@@ -1,0 +1,149 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-instrument-serif), Georgia, serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+
+  --color-paper: #f6f4ef;
+  --color-paper-alt: #edeae2;
+  --color-ink: #111110;
+  --color-ink-muted: #5c5a55;
+  --color-ink-subtle: #62645d;
+  --color-rule: rgba(17, 17, 16, 0.14);
+  --color-rule-strong: rgba(17, 17, 16, 0.3);
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+  background-color: #f6f4ef;
+  color: #111110;
+}
+
+body {
+  background-color: #f6f4ef;
+  color: #111110;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+::selection {
+  background-color: #111110;
+  color: #f6f4ef;
+}
+
+/* Subtle editorial architectural grid backdrop for specimen plates */
+.editorial-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(17, 17, 16, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(17, 17, 16, 0.06) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.editorial-grid-bg-dark {
+  background-image:
+    linear-gradient(to right, rgba(246, 244, 239, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(246, 244, 239, 0.08) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+/* Editorial prose styling for MDX notes */
+.editorial-prose h2 {
+  font-family: var(--font-serif);
+  font-size: clamp(1.75rem, 2.5vw, 2.35rem);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  margin-top: 2.75rem;
+  margin-bottom: 1rem;
+  color: #111110;
+}
+
+.editorial-prose h3 {
+  font-family: var(--font-sans);
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+  color: #111110;
+}
+
+.editorial-prose p {
+  font-size: 1.0625rem;
+  line-height: 1.78;
+  color: #2b2a27;
+  margin-bottom: 1.35rem;
+}
+
+.editorial-prose ul,
+.editorial-prose ol {
+  margin-bottom: 1.5rem;
+  padding-left: 1.25rem;
+}
+
+.editorial-prose ul {
+  list-style-type: disc;
+}
+
+.editorial-prose ol {
+  list-style-type: decimal;
+}
+
+.editorial-prose a {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.editorial-prose li {
+  font-size: 1.025rem;
+  line-height: 1.75;
+  color: #2b2a27;
+  margin-bottom: 0.45rem;
+  list-style-type: inherit;
+}
+
+.editorial-prose blockquote {
+  border-left: 1px solid #111110;
+  padding-left: 1.25rem;
+  margin: 2rem 0;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.45rem;
+  line-height: 1.4;
+  color: #111110;
+}
+
+.editorial-prose code {
+  font-family: var(--font-mono);
+  font-size: 0.875em;
+  background-color: #edeae2;
+  padding: 0.15rem 0.4rem;
+  border-radius: 2px;
+}
+
+.editorial-prose pre {
+  background-color: #111110;
+  color: #f6f4ef;
+  padding: 1.25rem;
+  overflow-x: auto;
+  margin: 1.75rem 0;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  line-height: 1.65;
+}
+
+.editorial-prose pre code {
+  background-color: transparent;
+  padding: 0;
+  color: inherit;
+}
+
+.editorial-prose hr {
+  border: 0;
+  border-top: 1px solid rgba(17, 17, 16, 0.14);
+  margin: 2.5rem 0;
+}

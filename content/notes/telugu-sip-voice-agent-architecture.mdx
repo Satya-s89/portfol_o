@@ -1,0 +1,23 @@
+---
+title: "Wiring a Low-Latency Telugu AI Phone Agent Over SIP"
+date: "2026-07-31"
+category: "Voice AI"
+readingTime: "5 min read"
+excerpt: "Connecting Twilio PSTN telephony to LiveKit, Sarvam Indic speech models, and Groq Llama 3.3 70B for natural Telugu and Tanglish conversations."
+relatedProject: "ai-caller"
+---
+
+Most voice AI demos live inside a browser tab with clean WebRTC audio. Real phone calls over PSTN introduce narrowband audio, abrupt interruptions, and regional code-switching.
+
+## The Streaming Pipeline
+
+For **ai-caller**, each stage of the conversation loop was chosen for Indic language accuracy and low turn-taking latency:
+
+1. **Twilio → LiveKit SIP:** Bridges standard telephone numbers into programmable real-time audio rooms.
+2. **Sarvam `saarika:v2.5`:** Handles Telugu and natural Telugu-English ("Tanglish") speech-to-text without mangling mixed phrases.
+3. **Groq Llama 3.3 70B:** Keeps conversational reasoning fast enough to feel natural on a phone call.
+4. **Sarvam `bulbul:v2`:** Synthesizes warm, natural Indian Telugu speech back to the caller.
+
+## Observability Matters
+
+Pairing the Python LiveKit agent with a live call transcript dashboard made debugging turn-taking, prompt tone, and silence thresholds straightforward during real phone tests.
